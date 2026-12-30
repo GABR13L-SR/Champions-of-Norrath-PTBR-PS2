@@ -42,5 +42,5 @@ Para que o patch funcione sem erros de checksum (`XD3_INVALID_INPUT`), utilize e
 ---
 
 ## 🙏 Créditos e Contato
-* **Tradução, Engenharia Reversa e Inserção:** Gabriel
+* **Tradução, Engenharia Reversa e Inserção:** GABR13L-SR
 * **Instagram:** [@gabriel.staehler](https://instagram.com)
