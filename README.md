@@ -3,7 +3,7 @@
 **Versão do Patch:** 1.0  
 **Idioma Original:** Inglês (USA)  
 **Idioma Traduzido:** Português do Brasil (PT-BR)  
-**Autor:** Gabriel (`@gabriel.staehler`)  
+**Autor:** GABR13L-SR (`@gabriel.staehler`)  
 **Formato do Patch:** `.xdelta`  
 
 ---
